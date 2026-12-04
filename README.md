@@ -283,5 +283,7 @@ See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for step-by-step **Vercel (Frontend
 
 ## 18. Team Members
 
-- **Kishan K R**
+- **Ayushmann sharma**
 - **Amith Shetty M**
+- **Basav Kumar**
+- **Bapu Gonda**
