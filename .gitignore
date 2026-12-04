@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.keras_cache/
+
+# Environment
+.env
+frontend/.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Large Dataset (download separately)
+dataset/UrbanSound8K/
+
+# Runtime SQLite database
+database/*.db
+database/*.sqlite*
+
+# Optionally ignore large trained weights if exceeding GitHub file limit
+# saved_models/*.keras
+
+# OS
+.DS_Store
+Thumbs.db

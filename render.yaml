@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: smart-city-audio-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn backend.app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: CORS_ORIGINS
+        value: "https://your-vercel-app.vercel.app"
+      - key: ALERT_HIGH_THRESHOLD
+        value: "0.65"
+      - key: ALERT_MEDIUM_THRESHOLD
+        value: "0.60"
+      - key: ALERT_LOW_THRESHOLD
+        value: "0.55"
+      - key: ALERT_TEMPORAL_CONFIRMATIONS
+        value: "2"
